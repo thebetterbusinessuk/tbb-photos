@@ -1,0 +1,60 @@
+[
+ {
+  "title": "J. Sainsbury's supermarket Camden Road, London.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/J._Sainsbury%27s_supermarket_Camden_Road%2C_London.jpg/1280px-J._Sainsbury%27s_supermarket_Camden_Road%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Philafrenzy",
+  "page": "https://commons.wikimedia.org/wiki/File:J._Sainsbury%27s_supermarket_Camden_Road,_London.jpg",
+  "name": "c01",
+  "search": "Sainsbury's supermarket",
+  "size": [
+   1280,
+   569
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Sainsbury's supermarket on Camden Road - geograph.org.uk - 776557.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sainsbury%27s_supermarket_on_Camden_Road_-_geograph.org.uk_-_776557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Oxyman",
+  "page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_on_Camden_Road_-_geograph.org.uk_-_776557.jpg",
+  "name": "c02",
+  "search": "Sainsbury's supermarket",
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/7/74/Sainsbury%27s_supermarket_on_Camden_Road_-_geograph.org.uk_-_776557.jpg?utm_source=commons.wi"
+ },
+ {
+  "title": "Sainsbury's supermarket - geograph.org.uk - 6780172.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sainsbury%27s_supermarket_-_geograph.org.uk_-_6780172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Croft",
+  "page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_-_geograph.org.uk_-_6780172.jpg",
+  "name": "c03",
+  "search": "Sainsbury's supermarket",
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/4/4d/Sainsbury%27s_supermarket_-_geograph.org.uk_-_6780172.jpg?utm_source=commons.wikimedia.org&ut"
+ },
+ {
+  "title": "Sainsbury's supermarket - geograph.org.uk - 5453977.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sainsbury%27s_supermarket_-_geograph.org.uk_-_5453977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Ian Taylor",
+  "page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_-_geograph.org.uk_-_5453977.jpg",
+  "name": "c04",
+  "search": "Sainsbury's supermarket",
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Sainsbury%27s_supermarket_-_geograph.org.uk_-_5453977.jpg?utm_source=commons.wikimedia.org&ut"
+ },
+ {
+  "title": "Sainsbury's supermarket - geograph.org.uk - 5377920.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sainsbury%27s_supermarket_-_geograph.org.uk_-_5377920.jpg/1280px-Sainsbury%27s_supermarket_-_geograph.org.uk_-_5377920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Sutcliffe",
+  "page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_-_geograph.org.uk_-_5377920.jpg",
+  "name": "c05",
+  "search": "Sainsbury's supermarket",
+  "size": [
+   1280,
+   910
+  ],
+  "file": "c05.jpg"
+ }
+]

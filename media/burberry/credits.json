@@ -1,0 +1,26 @@
+[
+ {
+  "title": "Burberry Factory, Basingstoke.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Burberry_Factory%2C_Basingstoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Hampshire and Solent Museums",
+  "page": "https://commons.wikimedia.org/wiki/File:Burberry_Factory,_Basingstoke.jpg",
+  "name": "c01",
+  "search": "Burberry trench coat",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Claridge's London Christmas tree 2015 (23695089782).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Claridge%27s_London_Christmas_tree_2015_%2823695089782%29.jpg/1280px-Claridge%27s_London_Christmas_tree_2015_%2823695089782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Loco Steve from Bromley , UK",
+  "page": "https://commons.wikimedia.org/wiki/File:Claridge%27s_London_Christmas_tree_2015_(23695089782).jpg",
+  "name": "c02",
+  "search": "Burberry trench coat",
+  "size": [
+   946,
+   1400
+  ],
+  "file": "c02.jpg"
+ }
+]

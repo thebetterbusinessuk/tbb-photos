@@ -1,0 +1,6 @@
+[
+ {
+  "search": "Red Bull can",
+  "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=Red+Bull+can&gsrlimit=30&prop=imageinfo&iiprop=u"
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "search": "Penguin Books",
+  "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=Penguin+Books&gsrlimit=30&prop=imageinfo&iiprop="
+ },
+ {
+  "title": "2026 at Exeter St Davids - Penguin vending machine.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2026_at_Exeter_St_Davids_-_Penguin_vending_machine.JPG/1280px-2026_at_Exeter_St_Davids_-_Penguin_vending_machine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Geof Sheppard",
+  "page": "https://commons.wikimedia.org/wiki/File:2026_at_Exeter_St_Davids_-_Penguin_vending_machine.JPG",
+  "name": "c01",
+  "search": "Penguin Books paperbacks",
+  "size": [
+   1120,
+   1400
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Gill Sans comparison.png",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Gill_Sans_comparison.png/1280px-Gill_Sans_comparison.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Pythoncoder, based on Blythwood",
+  "page": "https://commons.wikimedia.org/wiki/File:Gill_Sans_comparison.png",
+  "name": "c02",
+  "search": "Penguin Books paperbacks",
+  "size": [
+   1280,
+   462
+  ],
+  "file": "c02.jpg"
+ },
+ {
+  "title": "Hilary Mantel - A Place of Greater Safety.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hilary_Mantel_-_A_Place_of_Greater_Safety.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "Public domain",
+  "author": "Joseph Boze / Eug\u00e8ne Delacroix",
+  "page": "https://commons.wikimedia.org/wiki/File:Hilary_Mantel_-_A_Place_of_Greater_Safety.jpg",
+  "name": "c03",
+  "search": "Penguin Books paperbacks",
+  "size": [
+   634,
+   1048
+  ],
+  "file": "c03.jpg"
+ }
+]

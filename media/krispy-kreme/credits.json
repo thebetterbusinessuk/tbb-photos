@@ -1,0 +1,68 @@
+[
+ {
+  "title": "Krispy Kreme donuts.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Krispy_Kreme_donuts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC0",
+  "author": "Punker1999",
+  "page": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_donuts.jpg",
+  "name": "c01",
+  "search": "Krispy Kreme doughnuts",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Krispy Kreme Doughnuts counter, Wetherby Service Station.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Krispy_Kreme_Doughnuts_counter%2C_Wetherby_Service_Station.jpg/1280px-Krispy_Kreme_Doughnuts_counter%2C_Wetherby_Service_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Alan Stanton",
+  "page": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Doughnuts_counter,_Wetherby_Service_Station.jpg",
+  "name": "c02",
+  "search": "Krispy Kreme doughnuts",
+  "size": [
+   1009,
+   1400
+  ],
+  "file": "c02.jpg"
+ },
+ {
+  "title": "Krispy kreme assort.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Krispy_kreme_assort.JPG/1280px-Krispy_kreme_assort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 3.0",
+  "author": "Chensiyuan",
+  "page": "https://commons.wikimedia.org/wiki/File:Krispy_kreme_assort.JPG",
+  "name": "c03",
+  "search": "Krispy Kreme doughnuts",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c03.jpg"
+ },
+ {
+  "title": "Krispy Kreme Doughnuts neon sign on Ponce in Atlanta, July 2015.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Krispy_Kreme_Doughnuts_neon_sign_on_Ponce_in_Atlanta%2C_July_2015.jpg/1280px-Krispy_Kreme_Doughnuts_neon_sign_on_Ponce_in_Atlanta%2C_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Marc Merlin",
+  "page": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Doughnuts_neon_sign_on_Ponce_in_Atlanta,_July_2015.jpg",
+  "name": "c04",
+  "search": "Krispy Kreme doughnuts",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Krispy Kreme Doughnuts restaurant and neon sign on Ponce in Atlanta, July 2015.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Krispy_Kreme_Doughnuts_restaurant_and_neon_sign_on_Ponce_in_Atlanta%2C_July_2015.jpg/1280px-Krispy_Kreme_Doughnuts_restaurant_and_neon_sign_on_Ponce_in_Atlanta%2C_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Marc Merlin",
+  "page": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Doughnuts_restaurant_and_neon_sign_on_Ponce_in_Atlanta,_July_2015.jpg",
+  "name": "c05",
+  "search": "Krispy Kreme doughnuts",
+  "size": [
+   1280,
+   854
+  ],
+  "file": "c05.jpg"
+ }
+]

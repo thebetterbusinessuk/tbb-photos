@@ -1,0 +1,6 @@
+[
+ {
+  "search": "Lidl supermarket UK",
+  "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=Lidl+supermarket+UK&gsrlimit=30&prop=imageinfo&i"
+ }
+]
