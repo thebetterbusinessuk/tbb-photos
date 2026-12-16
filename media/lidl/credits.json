@@ -1,6 +1,126 @@
 [
  {
+  "title": "Lidl supermarket, Binley - geograph.org.uk - 2125024.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lidl_supermarket%2C_Binley_-_geograph.org.uk_-_2125024.jpg/1280px-Lidl_supermarket%2C_Binley_-_geograph.org.uk_-_2125024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "David P Howard",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_supermarket,_Binley_-_geograph.org.uk_-_2125024.jpg",
+  "name": "c01",
   "search": "Lidl supermarket UK",
-  "error": "429 Client Error: Too Many Requests for url: https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=Lidl+supermarket+UK&gsrlimit=30&prop=imageinfo&i"
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Lidl supermarket, Glasgow - geograph.org.uk - 5335926.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lidl_supermarket%2C_Glasgow_-_geograph.org.uk_-_5335926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "JThomas",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_supermarket,_Glasgow_-_geograph.org.uk_-_5335926.jpg",
+  "name": "c02",
+  "search": "Lidl supermarket UK",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Lidl supermarket, Bellingham - geograph.org.uk - 2303333.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lidl_supermarket%2C_Bellingham_-_geograph.org.uk_-_2303333.jpg/1280px-Lidl_supermarket%2C_Bellingham_-_geograph.org.uk_-_2303333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Stacey Harris",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_supermarket,_Bellingham_-_geograph.org.uk_-_2303333.jpg",
+  "name": "c03",
+  "search": "Lidl supermarket UK",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c03.jpg"
+ },
+ {
+  "title": "Lidl Supermarket, Wick - geograph.org.uk - 5986483.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lidl_Supermarket%2C_Wick_-_geograph.org.uk_-_5986483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "JThomas",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_Supermarket,_Wick_-_geograph.org.uk_-_5986483.jpg",
+  "name": "c04",
+  "search": "Lidl supermarket UK",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Lidl supermarket, Fort William - geograph.org.uk - 5824006.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lidl_supermarket%2C_Fort_William_-_geograph.org.uk_-_5824006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Roger Cornfoot",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_supermarket,_Fort_William_-_geograph.org.uk_-_5824006.jpg",
+  "name": "c05",
+  "search": "Lidl supermarket UK",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Lidl store in Avallon.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Lidl_store_in_Avallon.jpg/1280px-Lidl_store_in_Avallon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "\u0410\u043d\u0434\u0440\u0435\u0439 \u0420\u043e\u043c\u0430\u043d\u0435\u043d\u043a\u043e",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_store_in_Avallon.jpg",
+  "name": "c06",
+  "search": "Lidl store",
+  "size": [
+   1280,
+   964
+  ],
+  "file": "c06.jpg"
+ },
+ {
+  "title": "Lidl store in Pamplona.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lidl_store_in_Pamplona.jpg/1280px-Lidl_store_in_Pamplona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "\u0410\u043d\u0434\u0440\u0435\u0439 \u0420\u043e\u043c\u0430\u043d\u0435\u043d\u043a\u043e",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_store_in_Pamplona.jpg",
+  "name": "c07",
+  "search": "Lidl store",
+  "size": [
+   1280,
+   964
+  ],
+  "file": "c07.jpg"
+ },
+ {
+  "title": "Lidl Store, Blackpole, Worcester - geograph.org.uk - 4991619.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lidl_Store%2C_Blackpole%2C_Worcester_-_geograph.org.uk_-_4991619.jpg/1280px-Lidl_Store%2C_Blackpole%2C_Worcester_-_geograph.org.uk_-_4991619.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Jeff Gogarty",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_Store,_Blackpole,_Worcester_-_geograph.org.uk_-_4991619.jpg",
+  "name": "c08",
+  "search": "Lidl store",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c08.jpg"
+ },
+ {
+  "title": "Lidl Store - geograph.org.uk - 56330.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Lidl_Store_-_geograph.org.uk_-_56330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Brian Shaw",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_Store_-_geograph.org.uk_-_56330.jpg",
+  "name": "c09",
+  "search": "Lidl store",
+  "size": [
+   640,
+   480
+  ],
+  "file": "c09.jpg"
+ },
+ {
+  "title": "Lidl store, Machynys, Llanelli - geograph.org.uk - 2916438.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lidl_store%2C_Machynys%2C_Llanelli_-_geograph.org.uk_-_2916438.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Jaggery",
+  "page": "https://commons.wikimedia.org/wiki/File:Lidl_store,_Machynys,_Llanelli_-_geograph.org.uk_-_2916438.jpg",
+  "name": "c10",
+  "search": "Lidl store",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
  }
 ]

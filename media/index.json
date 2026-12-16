@@ -1,7 +1,7 @@
 {
  "cadbury": {
   "name": "Cadbury",
-  "photos": 0
+  "photos": 10
  },
  "sainsburys": {
   "name": "Sainsbury's",
@@ -13,7 +13,7 @@
  },
  "john-lewis": {
   "name": "John Lewis",
-  "photos": 0
+  "photos": 5
  },
  "halfords": {
   "name": "Halfords",
@@ -21,39 +21,39 @@
  },
  "bandq": {
   "name": "B&Q",
-  "photos": 0
+  "photos": 5
  },
  "screwfix": {
   "name": "Screwfix",
-  "photos": 0
+  "photos": 5
  },
  "wickes": {
   "name": "Wickes",
-  "photos": 0
+  "photos": 9
  },
  "royal-mail": {
   "name": "Royal Mail",
-  "photos": 0
+  "photos": 8
  },
  "aldi": {
   "name": "Aldi",
-  "photos": 0
+  "photos": 7
  },
  "lidl": {
   "name": "Lidl",
-  "photos": 0
+  "photos": 6
  },
  "iceland": {
   "name": "Iceland",
-  "photos": 0
+  "photos": 6
  },
  "morrisons": {
   "name": "Morrisons",
-  "photos": 0
+  "photos": 6
  },
  "asda": {
   "name": "Asda",
-  "photos": 0
+  "photos": 4
  },
  "co-op": {
   "name": "Co-op",
@@ -61,7 +61,7 @@
  },
  "pret-a-manger": {
   "name": "Pret A Manger",
-  "photos": 0
+  "photos": 7
  },
  "nandos": {
   "name": "Nando's",
@@ -69,7 +69,7 @@
  },
  "wagamama": {
   "name": "Wagamama",
-  "photos": 0
+  "photos": 4
  },
  "dominos": {
   "name": "Domino's",
@@ -77,11 +77,11 @@
  },
  "mcdonalds": {
   "name": "McDonald's",
-  "photos": 0
+  "photos": 8
  },
  "kfc": {
   "name": "KFC",
-  "photos": 0
+  "photos": 2
  },
  "krispy-kreme": {
   "name": "Krispy Kreme",
@@ -89,7 +89,7 @@
  },
  "warburtons": {
   "name": "Warburtons",
-  "photos": 0
+  "photos": 5
  },
  "hovis": {
   "name": "Hovis",
@@ -97,111 +97,27 @@
  },
  "marmite": {
   "name": "Marmite",
-  "photos": 0
- },
- "yorkshire-tea": {
-  "name": "Yorkshire Tea",
-  "photos": 0
- },
- "twinings": {
-  "name": "Twinings",
-  "photos": 0
- },
- "hp-sauce": {
-  "name": "HP Sauce",
-  "photos": 0
- },
- "weetabix": {
-  "name": "Weetabix",
-  "photos": 0
- },
- "quality-street": {
-  "name": "Quality Street",
-  "photos": 0
- },
- "kit-kat": {
-  "name": "Kit Kat",
-  "photos": 0
+  "photos": 8
  },
  "hotel-chocolat": {
   "name": "Hotel Chocolat",
   "photos": 2
  },
- "clarks": {
-  "name": "Clarks",
-  "photos": 0
- },
- "next": {
-  "name": "Next",
-  "photos": 0
- },
- "jd-sports": {
-  "name": "JD Sports",
-  "photos": 0
- },
  "burberry": {
   "name": "Burberry",
   "photos": 1
- },
- "barbour": {
-  "name": "Barbour",
-  "photos": 0
- },
- "raleigh": {
-  "name": "Raleigh",
-  "photos": 0
  },
  "aston-martin": {
   "name": "Aston Martin",
   "photos": 5
  },
- "mini": {
-  "name": "Mini",
-  "photos": 0
- },
  "land-rover": {
   "name": "Land Rover",
   "photos": 5
  },
- "morgan-motor": {
-  "name": "Morgan Motor",
-  "photos": 0
- },
- "virgin-atlantic": {
-  "name": "Virgin Atlantic",
-  "photos": 0
- },
- "ryanair": {
-  "name": "Ryanair",
-  "photos": 0
- },
- "british-airways": {
-  "name": "British Airways",
-  "photos": 0
- },
  "national-express": {
   "name": "National Express",
   "photos": 5
- },
- "eddie-stobart": {
-  "name": "Eddie Stobart",
-  "photos": 0
- },
- "hornby": {
-  "name": "Hornby",
-  "photos": 0
- },
- "hamleys": {
-  "name": "Hamleys",
-  "photos": 0
- },
- "whsmith": {
-  "name": "WHSmith",
-  "photos": 0
- },
- "waterstones": {
-  "name": "Waterstones",
-  "photos": 0
  },
  "penguin-books": {
   "name": "Penguin Books",
@@ -211,29 +127,13 @@
   "name": "Amazon",
   "photos": 5
  },
- "google": {
-  "name": "Google",
-  "photos": 0
- },
  "microsoft": {
   "name": "Microsoft",
   "photos": 5
  },
- "coca-cola": {
-  "name": "Coca-Cola",
-  "photos": 0
- },
  "pepsi": {
   "name": "Pepsi",
   "photos": 5
- },
- "red-bull": {
-  "name": "Red Bull",
-  "photos": 0
- },
- "ben-and-jerrys": {
-  "name": "Ben & Jerry's",
-  "photos": 0
  },
  "kelloggs": {
   "name": "Kellogg's",
@@ -246,14 +146,6 @@
  "heinz": {
   "name": "Heinz",
   "photos": 5
- },
- "samsung": {
-  "name": "Samsung",
-  "photos": 0
- },
- "sony": {
-  "name": "Sony",
-  "photos": 0
  },
  "nokia": {
   "name": "Nokia",
@@ -279,80 +171,16 @@
   "name": "Dyson",
   "photos": 5
  },
- "greggs": {
-  "name": "Greggs",
-  "photos": 0
- },
- "tesco": {
-  "name": "Tesco",
-  "photos": 0
- },
- "costa-coffee": {
-  "name": "Costa Coffee",
-  "photos": 0
- },
- "starbucks": {
-  "name": "Starbucks",
-  "photos": 0
- },
- "primark": {
-  "name": "Primark",
-  "photos": 0
- },
- "ikea": {
-  "name": "IKEA",
-  "photos": 0
- },
- "marks-and-spencer": {
-  "name": "Marks & Spencer",
-  "photos": 0
- },
- "currys": {
-  "name": "Currys",
-  "photos": 0
- },
- "argos": {
-  "name": "Argos",
-  "photos": 0
- },
- "walkers": {
-  "name": "Walkers",
-  "photos": 0
- },
- "toyota": {
-  "name": "Toyota",
-  "photos": 0
- },
- "easyjet": {
-  "name": "easyJet",
-  "photos": 0
- },
- "vodafone": {
-  "name": "Vodafone",
-  "photos": 0
- },
  "lego": {
   "name": "LEGO",
   "photos": 2
- },
- "nike": {
-  "name": "Nike",
-  "photos": 0
  },
  "apple": {
   "name": "Apple",
   "photos": 4
  },
- "netflix": {
-  "name": "Netflix",
-  "photos": 0
- },
  "airbnb": {
   "name": "Airbnb",
   "photos": 5
- },
- "ford": {
-  "name": "Ford",
-  "photos": 0
  }
 }
