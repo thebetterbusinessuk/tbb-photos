@@ -99,20 +99,80 @@
   "name": "Marmite",
   "photos": 8
  },
+ "yorkshire-tea": {
+  "name": "Yorkshire Tea",
+  "photos": 6
+ },
+ "twinings": {
+  "name": "Twinings",
+  "photos": 5
+ },
+ "hp-sauce": {
+  "name": "HP Sauce",
+  "photos": 6
+ },
+ "weetabix": {
+  "name": "Weetabix",
+  "photos": 2
+ },
+ "quality-street": {
+  "name": "Quality Street",
+  "photos": 10
+ },
+ "kit-kat": {
+  "name": "Kit Kat",
+  "photos": 10
+ },
  "hotel-chocolat": {
   "name": "Hotel Chocolat",
   "photos": 2
+ },
+ "clarks": {
+  "name": "Clarks",
+  "photos": 4
+ },
+ "next": {
+  "name": "Next",
+  "photos": 3
+ },
+ "jd-sports": {
+  "name": "JD Sports",
+  "photos": 10
  },
  "burberry": {
   "name": "Burberry",
   "photos": 1
  },
+ "barbour": {
+  "name": "Barbour",
+  "photos": 7
+ },
+ "raleigh": {
+  "name": "Raleigh",
+  "photos": 6
+ },
  "aston-martin": {
   "name": "Aston Martin",
   "photos": 5
  },
+ "mini": {
+  "name": "Mini",
+  "photos": 9
+ },
  "land-rover": {
   "name": "Land Rover",
+  "photos": 5
+ },
+ "morgan-motor": {
+  "name": "Morgan Motor",
+  "photos": 5
+ },
+ "virgin-atlantic": {
+  "name": "Virgin Atlantic",
+  "photos": 9
+ },
+ "ryanair": {
+  "name": "Ryanair",
   "photos": 5
  },
  "national-express": {
