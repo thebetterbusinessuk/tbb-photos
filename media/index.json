@@ -407,6 +407,10 @@
   "name": "Wilko",
   "photos": 6
  },
+ "dunelm": {
+  "name": "Dunelm",
+  "photos": 10
+ },
  "poundland": {
   "name": "Poundland",
   "photos": 7
@@ -418,6 +422,10 @@
  "ocado": {
   "name": "Ocado",
   "photos": 2
+ },
+ "thorntons": {
+  "name": "Thorntons",
+  "photos": 10
  },
  "tesla": {
   "name": "Tesla",
@@ -446,5 +454,69 @@
  "topic-uk-high-street": {
   "name": "UK high street",
   "photos": 2
+ },
+ "topic-bank-of-england": {
+  "name": "Bank of England",
+  "photos": 9
+ },
+ "topic-hm-treasury": {
+  "name": "HM Treasury",
+  "photos": 10
+ },
+ "topic-companies-house": {
+  "name": "Companies House",
+  "photos": 7
+ },
+ "topic-hmrc": {
+  "name": "HMRC",
+  "photos": 3
+ },
+ "topic-smart-meter": {
+  "name": "Smart meter",
+  "photos": 6
+ },
+ "topic-card-payment-terminal": {
+  "name": "Card payment terminal",
+  "photos": 8
+ },
+ "topic-delivery-van": {
+  "name": "Delivery van",
+  "photos": 6
+ },
+ "topic-office-interior": {
+  "name": "Office interior",
+  "photos": 9
+ },
+ "topic-cafe-interior": {
+  "name": "Cafe interior",
+  "photos": 9
+ },
+ "topic-warehouse-interior": {
+  "name": "Warehouse interior",
+  "photos": 6
+ },
+ "topic-shop-till": {
+  "name": "Shop till",
+  "photos": 9
+ },
+ "topic-construction-site": {
+  "name": "Construction site",
+  "photos": 4
+ },
+ "topic-laptop-on-desk": {
+  "name": "Laptop on desk",
+  "photos": 10
+ },
+ "topic-motorway-lorries": {
+  "name": "Motorway lorries",
+  "photos": 4
+ },
+ "topic-container-port": {
+  "name": "Container port",
+  "photos": 5
+ },
+ "topic-electricity-pylons": {
+  "name": "Electricity pylons",
+  "photos": 1
  }
 }
