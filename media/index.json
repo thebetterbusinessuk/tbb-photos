@@ -386,5 +386,65 @@
  "superdry": {
   "name": "Superdry",
   "photos": 4
+ },
+ "wedgwood": {
+  "name": "Wedgwood",
+  "photos": 2
+ },
+ "jaguar": {
+  "name": "Jaguar",
+  "photos": 5
+ },
+ "triumph-motorcycles": {
+  "name": "Triumph Motorcycles",
+  "photos": 5
+ },
+ "woolworths": {
+  "name": "Woolworths",
+  "photos": 6
+ },
+ "wilko": {
+  "name": "Wilko",
+  "photos": 6
+ },
+ "poundland": {
+  "name": "Poundland",
+  "photos": 7
+ },
+ "the-body-shop": {
+  "name": "The Body Shop",
+  "photos": 10
+ },
+ "ocado": {
+  "name": "Ocado",
+  "photos": 2
+ },
+ "tesla": {
+  "name": "Tesla",
+  "photos": 10
+ },
+ "spotify": {
+  "name": "Spotify",
+  "photos": 2
+ },
+ "uber": {
+  "name": "Uber",
+  "photos": 9
+ },
+ "sports-direct": {
+  "name": "Sports Direct",
+  "photos": 4
+ },
+ "boden": {
+  "name": "Boden",
+  "photos": 4
+ },
+ "rightmove": {
+  "name": "Rightmove",
+  "photos": 4
+ },
+ "topic-uk-high-street": {
+  "name": "UK high street",
+  "photos": 2
  }
 }

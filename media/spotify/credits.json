@@ -1,0 +1,34 @@
+[
+ {
+  "search": "Spotify",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Spotify HK Stockholm.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/1280px-Spotify_HK_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC0",
+  "author": "Goombah",
+  "page": "https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg",
+  "name": "c01",
+  "search": "Spotify headquarters",
+  "size": [
+   1050,
+   1400
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Spotify HQ.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Spotify_HQ.jpg/1280px-Spotify_HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Erik Stattin",
+  "page": "https://commons.wikimedia.org/wiki/File:Spotify_HQ.jpg",
+  "name": "c02",
+  "search": "Spotify headquarters",
+  "size": [
+   1280,
+   864
+  ],
+  "file": "c02.jpg"
+ }
+]

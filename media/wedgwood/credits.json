@@ -1,5 +1,9 @@
 [
  {
+  "search": "Wedgwood Barlaston",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
   "title": "Wedgwood Dessert plate mottled c. 1865.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Wedgwood_Dessert_plate_mottled_c._1865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "licence": "CC BY-SA 4.0",
@@ -7,7 +11,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_Dessert_plate_mottled_c._1865.jpg",
   "name": "c01",
   "search": "Wedgwood pottery",
-  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Wedgwood_Dessert_plate_mottled_c._1865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imag"
  },
  {
   "title": "Wedgwood Vintager figural c. 1875.jpg",
@@ -17,7 +21,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_Vintager_figural_c._1875.jpg",
   "name": "c02",
   "search": "Wedgwood pottery",
-  "error": "time budget used up"
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/6/6b/Wedgwood_Vintager_figural_c._1875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
  },
  {
   "title": "Pottery display, World of Wedgwood - geograph.org.uk - 5932554.jpg",
@@ -27,7 +31,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pottery_display,_World_of_Wedgwood_-_geograph.org.uk_-_5932554.jpg",
   "name": "c03",
   "search": "Wedgwood pottery",
-  "error": "skipped: time budget"
+  "error": "429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Pottery_display%2C_World_of_Wedgwood_-_geograph.org.uk_-_5932554.jpg?utm_source=commons.wikim"
  },
  {
   "title": "Wine and Water Ewer, 1780-1785, Wedgwood Pottery, Burslem, modeled by John Flaxman Sr., black basalt and gilt metal mounts - Art Institute of Chicago - DSC09816.JPG",
@@ -37,66 +41,24 @@
   "page": "https://commons.wikimedia.org/wiki/File:Wine_and_Water_Ewer,_1780-1785,_Wedgwood_Pottery,_Burslem,_modeled_by_John_Flaxman_Sr.,_black_basalt_and_gilt_metal_mounts_-_Art_Institute_of_Chicago_-_DSC09816.JPG",
   "name": "c04",
   "search": "Wedgwood pottery",
-  "error": "skipped: time budget"
+  "size": [
+   825,
+   1400
+  ],
+  "file": "c04.jpg"
  },
  {
-  "title": "Bust of Seneca, c. 1775, Wedgwood and Bentley Pottery, Burslem, black basalt - Art Institute of Chicago - DSC09831.JPG",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bust_of_Seneca%2C_c._1775%2C_Wedgwood_and_Bentley_Pottery%2C_Burslem%2C_black_basalt_-_Art_Institute_of_Chicago_-_DSC09831.JPG/1280px-Bust_of_Seneca%2C_c._1775%2C_Wedgwood_and_Bentley_Pottery%2C_Burslem%2C_black_basalt_-_Art_Institute_of_Chicago_-_DSC09831.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "Wine and Water Ewer, 1780-1785, Wedgwood Pottery, Burslem, modeled by John Flaxman Sr., black basalt and gilt metal mounts - Art Institute of Chicago - DSC09817.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Wine_and_Water_Ewer%2C_1780-1785%2C_Wedgwood_Pottery%2C_Burslem%2C_modeled_by_John_Flaxman_Sr.%2C_black_basalt_and_gilt_metal_mounts_-_Art_Institute_of_Chicago_-_DSC09817.JPG/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "licence": "CC0",
   "author": "Daderot",
-  "page": "https://commons.wikimedia.org/wiki/File:Bust_of_Seneca,_c._1775,_Wedgwood_and_Bentley_Pottery,_Burslem,_black_basalt_-_Art_Institute_of_Chicago_-_DSC09831.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Wine_and_Water_Ewer,_1780-1785,_Wedgwood_Pottery,_Burslem,_modeled_by_John_Flaxman_Sr.,_black_basalt_and_gilt_metal_mounts_-_Art_Institute_of_Chicago_-_DSC09817.JPG",
   "name": "c05",
   "search": "Wedgwood pottery",
-  "error": "skipped: time budget"
- },
- {
-  "title": "Wedgwood factory near Barlaston, Staffordshire - geograph.org.uk - 6939114.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Wedgwood_factory_near_Barlaston%2C_Staffordshire_-_geograph.org.uk_-_6939114.jpg/1280px-Wedgwood_factory_near_Barlaston%2C_Staffordshire_-_geograph.org.uk_-_6939114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "licence": "CC BY-SA 2.0",
-  "author": "Roger  D Kidd",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_factory_near_Barlaston,_Staffordshire_-_geograph.org.uk_-_6939114.jpg",
-  "name": "c06",
-  "search": "Wedgwood Barlaston",
-  "error": "skipped: time budget"
- },
- {
-  "title": "Wedgwood factory north of Barlaston, Staffordshire - geograph.org.uk - 6112672.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Wedgwood_factory_north_of_Barlaston%2C_Staffordshire_-_geograph.org.uk_-_6112672.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "licence": "CC BY-SA 2.0",
-  "author": "Roger  Kidd",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_factory_north_of_Barlaston,_Staffordshire_-_geograph.org.uk_-_6112672.jpg",
-  "name": "c07",
-  "search": "Wedgwood Barlaston",
-  "error": "skipped: time budget"
- },
- {
-  "title": "Wedgwood factory north of Barlaston in Staffordshire - geograph.org.uk - 5658217.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Wedgwood_factory_north_of_Barlaston_in_Staffordshire_-_geograph.org.uk_-_5658217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "licence": "CC BY-SA 2.0",
-  "author": "Roger  Kidd",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_factory_north_of_Barlaston_in_Staffordshire_-_geograph.org.uk_-_5658217.jpg",
-  "name": "c08",
-  "search": "Wedgwood Barlaston",
-  "error": "skipped: time budget"
- },
- {
-  "title": "Wedgwood factory north of Barlaston in Staffordshire - geograph.org.uk - 5658239.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Wedgwood_factory_north_of_Barlaston_in_Staffordshire_-_geograph.org.uk_-_5658239.jpg/1280px-Wedgwood_factory_north_of_Barlaston_in_Staffordshire_-_geograph.org.uk_-_5658239.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "licence": "CC BY-SA 2.0",
-  "author": "Roger  Kidd",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_factory_north_of_Barlaston_in_Staffordshire_-_geograph.org.uk_-_5658239.jpg",
-  "name": "c09",
-  "search": "Wedgwood Barlaston",
-  "error": "skipped: time budget"
- },
- {
-  "title": "Wedgwood factory north of Barlaston, Staffordshire - geograph.org.uk - 6112665.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Wedgwood_factory_north_of_Barlaston%2C_Staffordshire_-_geograph.org.uk_-_6112665.jpg/1280px-Wedgwood_factory_north_of_Barlaston%2C_Staffordshire_-_geograph.org.uk_-_6112665.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "licence": "CC BY-SA 2.0",
-  "author": "Roger  Kidd",
-  "page": "https://commons.wikimedia.org/wiki/File:Wedgwood_factory_north_of_Barlaston,_Staffordshire_-_geograph.org.uk_-_6112665.jpg",
-  "name": "c10",
-  "search": "Wedgwood Barlaston",
-  "error": "skipped: time budget"
+  "size": [
+   1050,
+   1400
+  ],
+  "file": "c05.jpg"
  }
 ]
