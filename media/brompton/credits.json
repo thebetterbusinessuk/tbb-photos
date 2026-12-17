@@ -1,0 +1,76 @@
+[
+ {
+  "search": "Brompton bicycle",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Folded-brompton-bicycle-on-fullsize-bike-P1010593.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Folded-brompton-bicycle-on-fullsize-bike-P1010593.jpg/1280px-Folded-brompton-bicycle-on-fullsize-bike-P1010593.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Todd Fahrner",
+  "page": "https://commons.wikimedia.org/wiki/File:Folded-brompton-bicycle-on-fullsize-bike-P1010593.jpg",
+  "name": "c01",
+  "search": "Brompton folding bike",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Brompton ventoux.JPG",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brompton_ventoux.JPG/1280px-Brompton_ventoux.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "Public domain",
+  "author": "Flurin",
+  "page": "https://commons.wikimedia.org/wiki/File:Brompton_ventoux.JPG",
+  "name": "c02",
+  "search": "Brompton folding bike",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c02.jpg"
+ },
+ {
+  "title": "2021-10-23-idra-presse-brompton-bicycle-giga-press.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2021-10-23-idra-presse-brompton-bicycle-giga-press.jpg/1280px-2021-10-23-idra-presse-brompton-bicycle-giga-press.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC0",
+  "author": "Paul Sladen",
+  "page": "https://commons.wikimedia.org/wiki/File:2021-10-23-idra-presse-brompton-bicycle-giga-press.jpg",
+  "name": "c03",
+  "search": "Brompton folding bike",
+  "size": [
+   1280,
+   1280
+  ],
+  "file": "c03.jpg"
+ },
+ {
+  "title": "Brompton-bicycle-world-championships-2009-bikes.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Brompton-bicycle-world-championships-2009-bikes.jpg/1280px-Brompton-bicycle-world-championships-2009-bikes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Richard Pope",
+  "page": "https://commons.wikimedia.org/wiki/File:Brompton-bicycle-world-championships-2009-bikes.jpg",
+  "name": "c04",
+  "search": "Brompton folding bike",
+  "size": [
+   1280,
+   959
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Brompton-Ritchie.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Brompton-Ritchie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 3.0",
+  "author": "Marcbel",
+  "page": "https://commons.wikimedia.org/wiki/File:Brompton-Ritchie.jpg",
+  "name": "c05",
+  "search": "Brompton folding bike",
+  "size": [
+   622,
+   934
+  ],
+  "file": "c05.jpg"
+ }
+]

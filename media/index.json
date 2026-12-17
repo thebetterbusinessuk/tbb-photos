@@ -303,16 +303,88 @@
   "name": "IKEA",
   "photos": 3
  },
+ "marks-and-spencer": {
+  "name": "Marks & Spencer",
+  "photos": 3
+ },
+ "currys": {
+  "name": "Currys",
+  "photos": 6
+ },
+ "argos": {
+  "name": "Argos",
+  "photos": 4
+ },
+ "walkers": {
+  "name": "Walkers",
+  "photos": 7
+ },
+ "toyota": {
+  "name": "Toyota",
+  "photos": 8
+ },
+ "easyjet": {
+  "name": "easyJet",
+  "photos": 5
+ },
+ "vodafone": {
+  "name": "Vodafone",
+  "photos": 7
+ },
  "lego": {
   "name": "LEGO",
   "photos": 2
+ },
+ "nike": {
+  "name": "Nike",
+  "photos": 7
  },
  "apple": {
   "name": "Apple",
   "photos": 4
  },
+ "netflix": {
+  "name": "Netflix",
+  "photos": 4
+ },
  "airbnb": {
   "name": "Airbnb",
   "photos": 5
+ },
+ "ford": {
+  "name": "Ford",
+  "photos": 10
+ },
+ "monzo": {
+  "name": "Monzo",
+  "photos": 2
+ },
+ "brompton": {
+  "name": "Brompton",
+  "photos": 5
+ },
+ "innocent": {
+  "name": "Innocent",
+  "photos": 8
+ },
+ "moonpig": {
+  "name": "Moonpig",
+  "photos": 4
+ },
+ "lush": {
+  "name": "Lush",
+  "photos": 8
+ },
+ "dr-martens": {
+  "name": "Dr. Martens",
+  "photos": 5
+ },
+ "nintendo": {
+  "name": "Nintendo",
+  "photos": 9
+ },
+ "superdry": {
+  "name": "Superdry",
+  "photos": 4
  }
 }

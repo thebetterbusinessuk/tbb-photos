@@ -1,0 +1,72 @@
+[
+ {
+  "search": "Superdry store",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Superdry store in the Westgate shopping center.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Superdry_store_in_the_Westgate_shopping_center.jpg/1280px-Superdry_store_in_the_Westgate_shopping_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY 2.0",
+  "author": "Chris Rycroft",
+  "page": "https://commons.wikimedia.org/wiki/File:Superdry_store_in_the_Westgate_shopping_center.jpg",
+  "name": "c01",
+  "search": "Superdry shop",
+  "size": [
+   1280,
+   825
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Superdry (5680143177).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Superdry_%285680143177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY 2.0",
+  "author": "ta@keshi kimi",
+  "page": "https://commons.wikimedia.org/wiki/File:Superdry_(5680143177).jpg",
+  "name": "c02",
+  "search": "Superdry shop",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Superdry London.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Superdry_London.jpg/1280px-Superdry_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 3.0",
+  "author": "Tiia Monto",
+  "page": "https://commons.wikimedia.org/wiki/File:Superdry_London.jpg",
+  "name": "c03",
+  "search": "Superdry shop",
+  "size": [
+   1123,
+   1400
+  ],
+  "file": "c03.jpg"
+ },
+ {
+  "title": "Superdry shirts.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Superdry_shirts.jpg/1280px-Superdry_shirts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Tiia Monto",
+  "page": "https://commons.wikimedia.org/wiki/File:Superdry_shirts.jpg",
+  "name": "c04",
+  "search": "Superdry shop",
+  "size": [
+   1280,
+   917
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Superdry \u6975\u5ea6\u4e7e\u71e5\u3057\u306a\u3055\u3044 (3788283963).jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Superdry_%E6%A5%B5%E5%BA%A6%E4%B9%BE%E7%87%A5%E3%81%97%E3%81%AA%E3%81%95%E3%81%84_%283788283963%29.jpg/1280px-Superdry_%E6%A5%B5%E5%BA%A6%E4%B9%BE%E7%87%A5%E3%81%97%E3%81%AA%E3%81%95%E3%81%84_%283788283963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY 2.0",
+  "author": "David Pursehouse",
+  "page": "https://commons.wikimedia.org/wiki/File:Superdry_%E6%A5%B5%E5%BA%A6%E4%B9%BE%E7%87%A5%E3%81%97%E3%81%AA%E3%81%95%E3%81%84_(3788283963).jpg",
+  "name": "c05",
+  "search": "Superdry shop",
+  "size": [
+   1050,
+   1400
+  ],
+  "file": "c05.jpg"
+ }
+]
