@@ -175,9 +175,33 @@
   "name": "Ryanair",
   "photos": 5
  },
+ "british-airways": {
+  "name": "British Airways",
+  "photos": 6
+ },
  "national-express": {
   "name": "National Express",
   "photos": 5
+ },
+ "eddie-stobart": {
+  "name": "Eddie Stobart",
+  "photos": 2
+ },
+ "hornby": {
+  "name": "Hornby",
+  "photos": 10
+ },
+ "hamleys": {
+  "name": "Hamleys",
+  "photos": 2
+ },
+ "whsmith": {
+  "name": "WHSmith",
+  "photos": 2
+ },
+ "waterstones": {
+  "name": "Waterstones",
+  "photos": 4
  },
  "penguin-books": {
   "name": "Penguin Books",
@@ -187,13 +211,29 @@
   "name": "Amazon",
   "photos": 5
  },
+ "google": {
+  "name": "Google",
+  "photos": 10
+ },
  "microsoft": {
   "name": "Microsoft",
   "photos": 5
  },
+ "coca-cola": {
+  "name": "Coca-Cola",
+  "photos": 10
+ },
  "pepsi": {
   "name": "Pepsi",
   "photos": 5
+ },
+ "red-bull": {
+  "name": "Red Bull",
+  "photos": 10
+ },
+ "ben-and-jerrys": {
+  "name": "Ben & Jerry's",
+  "photos": 10
  },
  "kelloggs": {
   "name": "Kellogg's",
@@ -206,6 +246,14 @@
  "heinz": {
   "name": "Heinz",
   "photos": 5
+ },
+ "samsung": {
+  "name": "Samsung",
+  "photos": 10
+ },
+ "sony": {
+  "name": "Sony",
+  "photos": 8
  },
  "nokia": {
   "name": "Nokia",
@@ -230,6 +278,30 @@
  "dyson": {
   "name": "Dyson",
   "photos": 5
+ },
+ "greggs": {
+  "name": "Greggs",
+  "photos": 10
+ },
+ "tesco": {
+  "name": "Tesco",
+  "photos": 6
+ },
+ "costa-coffee": {
+  "name": "Costa Coffee",
+  "photos": 8
+ },
+ "starbucks": {
+  "name": "Starbucks",
+  "photos": 5
+ },
+ "primark": {
+  "name": "Primark",
+  "photos": 1
+ },
+ "ikea": {
+  "name": "IKEA",
+  "photos": 3
  },
  "lego": {
   "name": "LEGO",

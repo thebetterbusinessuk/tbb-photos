@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "search": "Waterstones bookshop",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Waterstones Piccadilly 2025-11-14.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Waterstones_Piccadilly_2025-11-14.jpg/1280px-Waterstones_Piccadilly_2025-11-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY 4.0",
+  "author": "Matt Brown",
+  "page": "https://commons.wikimedia.org/wiki/File:Waterstones_Piccadilly_2025-11-14.jpg",
+  "name": "c01",
+  "search": "Waterstones Piccadilly",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Dan Jones, Waterstones, Piccadilly, London, 4 December 2025.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg/1280px-Dan_Jones%2C_Waterstones%2C_Piccadilly%2C_London%2C_4_December_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Edwardx",
+  "page": "https://commons.wikimedia.org/wiki/File:Dan_Jones,_Waterstones,_Piccadilly,_London,_4_December_2025.jpg",
+  "name": "c02",
+  "search": "Waterstones Piccadilly",
+  "size": [
+   1254,
+   1400
+  ],
+  "file": "c02.jpg"
+ },
+ {
+  "title": "Waterstones Piccadilly 11 September 2006.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Waterstones_Piccadilly_11_September_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY 2.0",
+  "author": "Matt Brown",
+  "page": "https://commons.wikimedia.org/wiki/File:Waterstones_Piccadilly_11_September_2006.jpg",
+  "name": "c03",
+  "search": "Waterstones Piccadilly",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Author M. G. Leonard looking in Waterstones Piccadilly window at the Beetle Boy display.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Author_M._G._Leonard_looking_in_Waterstones_Piccadilly_window_at_the_Beetle_Boy_display.jpg/1280px-Author_M._G._Leonard_looking_in_Waterstones_Piccadilly_window_at_the_Beetle_Boy_display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Maya Gabrielle",
+  "page": "https://commons.wikimedia.org/wiki/File:Author_M._G._Leonard_looking_in_Waterstones_Piccadilly_window_at_the_Beetle_Boy_display.jpg",
+  "name": "c04",
+  "search": "Waterstones Piccadilly",
+  "size": [
+   1050,
+   1400
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Michael Ball 20231207.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Michael_Ball_20231207.jpg/1280px-Michael_Ball_20231207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Edwardx",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Ball_20231207.jpg",
+  "name": "c05",
+  "search": "Waterstones Piccadilly",
+  "size": [
+   1235,
+   1400
+  ],
+  "file": "c05.jpg"
+ }
+]

@@ -1,1 +1,64 @@
-[]
+[
+ {
+  "search": "Hamleys toy shop",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Hamleys, Regent Street, W1 - geograph.org.uk - 2029400.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hamleys%2C_Regent_Street%2C_W1_-_geograph.org.uk_-_2029400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Phillip Perry",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamleys,_Regent_Street,_W1_-_geograph.org.uk_-_2029400.jpg",
+  "name": "c01",
+  "search": "Hamleys Regent Street",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Window Display, Hamleys, Regent Street W1 - geograph.org.uk - 4260848.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Window_Display%2C_Hamleys%2C_Regent_Street_W1_-_geograph.org.uk_-_4260848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Robin Sones",
+  "page": "https://commons.wikimedia.org/wiki/File:Window_Display,_Hamleys,_Regent_Street_W1_-_geograph.org.uk_-_4260848.jpg",
+  "name": "c02",
+  "search": "Hamleys Regent Street",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Christmas window display, Hamleys, Regent Street W1 - geograph.org.uk - 4260850.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Christmas_window_display%2C_Hamleys%2C_Regent_Street_W1_-_geograph.org.uk_-_4260850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Robin Sones",
+  "page": "https://commons.wikimedia.org/wiki/File:Christmas_window_display,_Hamleys,_Regent_Street_W1_-_geograph.org.uk_-_4260850.jpg",
+  "name": "c03",
+  "search": "Hamleys Regent Street",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Hamleys, Regent Street 2026-04-01.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hamleys%2C_Regent_Street_2026-04-01.jpg/1280px-Hamleys%2C_Regent_Street_2026-04-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY 4.0",
+  "author": "Matt Brown",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamleys,_Regent_Street_2026-04-01.jpg",
+  "name": "c04",
+  "search": "Hamleys Regent Street",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Hamleys Window, Regent Street, London - geograph.org.uk - 5585269.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hamleys_Window%2C_Regent_Street%2C_London_-_geograph.org.uk_-_5585269.jpg/1280px-Hamleys_Window%2C_Regent_Street%2C_London_-_geograph.org.uk_-_5585269.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Christine Matthews",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamleys_Window,_Regent_Street,_London_-_geograph.org.uk_-_5585269.jpg",
+  "name": "c05",
+  "search": "Hamleys Regent Street",
+  "size": [
+   1280,
+   720
+  ],
+  "file": "c05.jpg"
+ }
+]
