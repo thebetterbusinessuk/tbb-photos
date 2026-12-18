@@ -1,0 +1,68 @@
+[
+ {
+  "search": "Shopping mall interior UK",
+  "error": "Commons said: {\"code\": \"cirrussearch-too-busy-error\", \"info\": \"Search is currently too busy. Please try again later.\", \"*\": \"See https://commons.wikimedia.org/w/api.php for A"
+ },
+ {
+  "title": "Eastgate-Shopping-Centre-Gloucester-September-2024.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Eastgate-Shopping-Centre-Gloucester-September-2024.jpg/1280px-Eastgate-Shopping-Centre-Gloucester-September-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 4.0",
+  "author": "Acediscovery",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastgate-Shopping-Centre-Gloucester-September-2024.jpg",
+  "name": "c01",
+  "search": "Shopping centre UK",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c01.jpg"
+ },
+ {
+  "title": "Eastgate Shopping Centre - geograph.org.uk - 3577104.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Eastgate_Shopping_Centre_-_geograph.org.uk_-_3577104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Neil Owen",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastgate_Shopping_Centre_-_geograph.org.uk_-_3577104.jpg",
+  "name": "c02",
+  "search": "Shopping centre UK",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Concrete Jungle at the Gyle Shopping Centre - geograph.org.uk - 4326332.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Concrete_Jungle_at_the_Gyle_Shopping_Centre_-_geograph.org.uk_-_4326332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "licence": "CC BY-SA 2.0",
+  "author": "Jim Barton",
+  "page": "https://commons.wikimedia.org/wiki/File:Concrete_Jungle_at_the_Gyle_Shopping_Centre_-_geograph.org.uk_-_4326332.jpg",
+  "name": "c03",
+  "search": "Shopping centre UK",
+  "error": "429 Client Error: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1) for url: "
+ },
+ {
+  "title": "Silverburn Shopping centre - geograph.org.uk - 7405423.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Silverburn_Shopping_centre_-_geograph.org.uk_-_7405423.jpg/1280px-Silverburn_Shopping_centre_-_geograph.org.uk_-_7405423.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "Malcolm Neal",
+  "page": "https://commons.wikimedia.org/wiki/File:Silverburn_Shopping_centre_-_geograph.org.uk_-_7405423.jpg",
+  "name": "c04",
+  "search": "Shopping centre UK",
+  "size": [
+   1280,
+   853
+  ],
+  "file": "c04.jpg"
+ },
+ {
+  "title": "Entrance to Eastgate Shopping Centre - geograph.org.uk - 5234884.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Entrance_to_Eastgate_Shopping_Centre_-_geograph.org.uk_-_5234884.jpg/1280px-Entrance_to_Eastgate_Shopping_Centre_-_geograph.org.uk_-_5234884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "licence": "CC BY-SA 2.0",
+  "author": "David Smith",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Eastgate_Shopping_Centre_-_geograph.org.uk_-_5234884.jpg",
+  "name": "c05",
+  "search": "Shopping centre UK",
+  "size": [
+   1280,
+   960
+  ],
+  "file": "c05.jpg"
+ }
+]

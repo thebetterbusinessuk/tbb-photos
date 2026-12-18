@@ -518,5 +518,33 @@
  "topic-electricity-pylons": {
   "name": "Electricity pylons",
   "photos": 1
+ },
+ "topic-solar-panels": {
+  "name": "Solar panels",
+  "photos": 7
+ },
+ "topic-market-stall": {
+  "name": "Market stall",
+  "photos": 6
+ },
+ "topic-factory-floor": {
+  "name": "Factory floor",
+  "photos": 3
+ },
+ "topic-shopping-centre": {
+  "name": "Shopping centre",
+  "photos": 3
+ },
+ "topic-petrol-station": {
+  "name": "Petrol station",
+  "photos": 5
+ },
+ "topic-post-office": {
+  "name": "Post Office",
+  "photos": 10
+ },
+ "topic-bank-branch": {
+  "name": "Bank branch",
+  "photos": 9
  }
 }
